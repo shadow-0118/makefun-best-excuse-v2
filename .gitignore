@@ -1,0 +1,5 @@
+output/
+*.tar.gz
+_session-slim.vscdb
+.makefun/freshness.json.bak
+__pycache__/
